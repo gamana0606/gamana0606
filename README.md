@@ -1,8 +1,8 @@
 ### 🚀 About Me
 
-I'm a 2nd-year Computer Science Engineering Student at SRM Institute of Science and Technology (SRMIST).
+A Computer Science Engineering Student at SRM Institute of Science and Technology (SRMIST).
 
-🌱 I'm currently focused on improving my skills in **C++**, **Object-Oriented Programming (OOP)**, and **Data Structures & Algorithms (DSA)**.
+🌱Currently focused on improving my skills in **C++**, **Object-Oriented Programming (OOP)**, and **Data Structures & Algorithms (DSA)**.
 
 ---
 
